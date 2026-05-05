@@ -1,0 +1,7 @@
+Policy Number: POL12345
+Name of Insured: vamshikrishna
+Date of Loss: 01-05-2026
+Time: 10:30 AM
+Location: Hyderabad
+Description: Minor accident with front bumper damage.
+Estimated Damage: 15000

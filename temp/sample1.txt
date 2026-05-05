@@ -1,0 +1,7 @@
+Policy Number: POL12345
+Name of Insured: John Doe
+Date of Loss: 2024-01-01
+Time: 10:30 AM
+Location: New York
+Description: Minor accident with front bumper damage.
+Estimated Damage: 15000
